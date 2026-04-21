@@ -1,2 +1,2 @@
 # HTML
-Criando um editor HTML simples usando C#.
+Criando um editor HTML simples usando C#. O programa apenas simula o que seria criar e editar textos em HTML, permitindo inclusive alterar a cor do texto e do fundo, alterar o formato da caixa de texto, entre outras coisas. Note que o arquivo "program.cs" está praticamente vazio, ele é apenas a base do algoritmo, mas dentro dele tem um comando de código que "invoca" ou chama o arquivo "menu.cs", chamando para ele tudo o que está dentro daquele arquivo, isso simplifica o processo porque permite que você escreva toda a lógica do código em um arquivo separado e depois simplesmente chame ele no arquivo base ou principal, deixa o código mais sucinto e fácil de entender.
