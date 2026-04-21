@@ -1,0 +1,14 @@
+C:\Users\r0nin\source\repos\HTML\HTML\bin\Debug\net10.0\HTML.exe
+C:\Users\r0nin\source\repos\HTML\HTML\bin\Debug\net10.0\HTML.deps.json
+C:\Users\r0nin\source\repos\HTML\HTML\bin\Debug\net10.0\HTML.runtimeconfig.json
+C:\Users\r0nin\source\repos\HTML\HTML\bin\Debug\net10.0\HTML.dll
+C:\Users\r0nin\source\repos\HTML\HTML\bin\Debug\net10.0\HTML.pdb
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.AssemblyInfoInputs.cache
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.AssemblyInfo.cs
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.csproj.CoreCompileInputs.cache
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.dll
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\refint\HTML.dll
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.pdb
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\HTML.genruntimeconfig.cache
+C:\Users\r0nin\source\repos\HTML\HTML\obj\Debug\net10.0\ref\HTML.dll
